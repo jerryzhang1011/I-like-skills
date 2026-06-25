@@ -1,0 +1,4 @@
+interface:
+  display_name: "MiniMax TTS"
+  short_description: "Generate English MiniMax voiceovers for any kind of video."
+  default_prompt: "Use MiniMax TTS to generate an English MP3 voiceover for a video."
